@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>César Alejandro | Mecánica Automotriz</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="./assets/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    
+    <style>
+      /* Estilos para la galería de trabajos */
+      .experiencia-list {
+        display: grid;
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .carro {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .carro-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        color: #ffa500;
+        text-transform: capitalize;
+      }
+
+      .carro-galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .estado {
+        text-align: center;
+      }
+
+      .estado h4 {
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 0.75rem;
+        color: #fff;
+      }
+
+      .estado img {
+        width: 100%;
+        max-width: 350px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .estado img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .carro-galeria {
+          grid-template-columns: 1fr;
+        }
+
+        .estado img {
+          max-width: 100%;
+          height: 200px;
+        }
+      }
+    </style>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <main>
+      <!-- ===== SIDEBAR ===== -->
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="./assets/images/my-avatar.png"
+              alt="César Alejandro"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name">César Alejandro</h1>
+            <p class="title">Mecánico Automotriz Profesional</p>
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Contacto</span>
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+                <a href="mailto:molinacastanoc@gmail.com" class="contact-link">
+                  molinacastanoc@gmail.com
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="call-outline"></ion-icon>
+              </div>
+              <div class="contact-info">
+                <p class="contact-title">Teléfono</p>
+                <a href="tel:+573168972965" class="contact-link">
+                  +57 316 897 2965
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+              <div class="contact-info">
+                <p class="contact-title">Ubicación</p>
+                <address>La Virginia, Risaralda, Colombia</address>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- ===== MAIN CONTENT ===== -->
+      <div class="main-content">
+        <!-- ===== NAVBAR ===== -->
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>Sobre mí</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Trabajos</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Experiencia</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contacto</button>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- ===== SOBRE MÍ ===== -->
+        <article class="about active" data-page="sobre-mi">
+          <header>
+            <h2 class="h2 article-title">Sobre mí</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              Soy César Alejandro Molina Castaño, mecánico automotriz profesional
+              con 46 años de edad, nacido en 1979 en La Virginia, Risaralda,
+              Colombia. Inicié mi carrera en la mecánica a los 16 años y desde
+              2022 me dedico de manera integral a la reparación y mantenimiento
+              de vehículos.
+            </p>
+
+            <p>
+              Mi especialización abarca mecánica general, latonería y pintura
+              automotriz, electricidad automotriz, reparaciones en fibra de vidrio
+              y plástico, así como soldadura general. Mi compromiso es brindar
+              servicios de alta calidad, con honestidad, confiabilidad y un enfoque
+              prioritario en la seguridad, durabilidad y satisfacción total de cada cliente.
+            </p>
+          </section>
+
+          <!-- ===== SERVICIOS ===== -->
+          <section class="service">
+            <h3 class="h3 service-title">Servicios</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <ion-icon name="car-outline"></ion-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Mecánica Automotriz</h4>
+                  <p class="service-item-text">
+                    Diagnóstico, reparación y mantenimiento preventivo y
+                    correctivo en todo tipo de vehículos.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <ion-icon name="color-palette-outline"></ion-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Latonería y Pintura</h4>
+                  <p class="service-item-text">
+                    Reparación de carrocería, pintura profesional, restauración
+                    estética y trabajos en fibra de vidrio.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <ion-icon name="construct-outline"></ion-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Soldadura</h4>
+                  <p class="service-item-text">
+                    Soldadura en aluminio, acero, hierro y estructuras metálicas
+                    para vehículos y chasis.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <ion-icon name="settings-outline"></ion-icon>
+                </div>
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Servicios Especiales</h4>
+                  <p class="service-item-text">
+                    Restauración de vehículos clásicos, frenos, suspensión,
+                    escaneo electrónico y sistemas eléctricos.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!-- ===== TRABAJOS ===== -->
+        <article class="trabajos" data-page="trabajos">
+          <header>
+            <h2 class="h2 article-title">Trabajos Realizados</h2>
+          </header>
+
+          <section class="experiencia-list">
+            <!-- CARRO 1 -->
+            <div class="carro">
+              <h3 class="carro-title">Chevrolet Luv</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-1/antes/Chevrolet luv -00.jpg"
+                    alt="Chevrolet Luv - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-1/proceso/Chevrolet luv -04.jpg"
+                    alt="Chevrolet Luv - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-1/despues/Chevrolet luv -02.jpg"
+                    alt="Chevrolet Luv - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 2 -->
+            <div class="carro">
+              <h3 class="carro-title">Hyundai Accent</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-2/antes/Hiunday accent - 00.jpg"
+                    alt="Hyundai Accent - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-2/proceso/Hiunday accent - 03.jpg"
+                    alt="Hyundai Accent - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-2/despues/Hiunday accent - 04.jpg"
+                    alt="Hyundai Accent - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 3 -->
+            <div class="carro">
+              <h3 class="carro-title">Willys 56</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-10/antes/Willis 56 -00.jpg"
+                    alt="Willys 56 - Antes de la restauración"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-10/proceso/Willis 56 -01.jpg"
+                    alt="Willys 56 - Durante la restauración"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-10/despues/Willis 56 - 03.jpg"
+                    alt="Willys 56 - Después de la restauración"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 4 -->
+            <div class="carro">
+              <h3 class="carro-title">International</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-3/antes/Internacional - 00.jpg"
+                    alt="International - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-3/proceso/Internacional - 04.jpg"
+                    alt="International - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-3/despues/Internacional - 22.jpg"
+                    alt="International - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 5 -->
+            <div class="carro">
+              <h3 class="carro-title">Kenworth</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-4/antes/Kenworth -00.jpg"
+                    alt="Kenworth - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-4/proceso/Kenworth -04.jpg"
+                    alt="Kenworth - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-4/despues/Kenworth -10.jpg"
+                    alt="Kenworth - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 6 -->
+            <div class="carro">
+              <h3 class="carro-title">Renault Logan</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-5/antes/logan - 00.jpg"
+                    alt="Renault Logan - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-5/proceso/logan - 01.jpg"
+                    alt="Renault Logan - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-5/despues/logan - 05.jpg"
+                    alt="Renault Logan - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 7 -->
+            <div class="carro">
+              <h3 class="carro-title">Mazda 323</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-6/antes/Mazda 323 -00.jpg"
+                    alt="Mazda 323 - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-6/proceso/Mazda 323 - 01.jpg"
+                    alt="Mazda 323 - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-6/despues/Mazda 323 - 05.jpg"
+                    alt="Mazda 323 - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 8 -->
+            <div class="carro">
+              <h3 class="carro-title">Suzuki Vitara</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-7/antes/Suzuki Vitara - 00.jpg"
+                    alt="Suzuki Vitara - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-7/proceso/Suzuki Vitara - 01.jpg"
+                    alt="Suzuki Vitara - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-7/despues/Suzuki Vitara - 02.jpg"
+                    alt="Suzuki Vitara - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 9 -->
+            <div class="carro">
+              <h3 class="carro-title">Vagón de Caña</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-8/antes/Vagón de caña -00.jpg"
+                    alt="Vagón de Caña - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-8/proceso/Vagón de caña - 05.jpg"
+                    alt="Vagón de Caña - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-8/despues/Vagón de caña - 07.jpg"
+                    alt="Vagón de Caña - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- CARRO 10 -->
+            <div class="carro">
+              <h3 class="carro-title">Volkswagen</h3>
+
+              <div class="carro-galeria">
+                <div class="estado">
+                  <h4>Antes</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-9/antes/Volkswagen -00.jpg"
+                    alt="Volkswagen - Antes de la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Proceso</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-9/proceso/Volkswagen -04.jpg "
+                    alt="Volkswagen - Durante la reparación"
+                  />
+                </div>
+
+                <div class="estado">
+                  <h4>Después</h4>
+                  <img
+                    src="./assets/images/experiencia/Photos-3-001 (2)/Photos-3-001 (2)/carro-9/despues/Volkswagen -09.jpg"
+                    alt="Volkswagen - Después de la reparación"
+                  />
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <!-- ===== EXPERIENCIA ===== -->
+        <article class="experiencia" data-page="experiencia">
+          <header>
+            <h2 class="h2 article-title">Experiencia Profesional</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Inicio en Mecánica Automotriz</h3>
+                <span class="timeline-date">1995</span>
+                <p class="timeline-text">
+                  Inicié mi carrera profesional en la mecánica automotriz a los 16 años, adquiriendo sólidos conocimientos en reparación y mantenimiento vehicular. A lo largo de tres  en latoneria y pintura , y 2 decadas desarrollado de la mecanica una amplia experiencia técnica que me permite resolver con precisión y eficiencia los desafíos más complejos en el sector automotriz.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Especialista en Latonería, Pintura</h3>
+                <span class="timeline-date">2005</span>
+                <p class="timeline-text">
+                  Me especialicé profundamente en trabajos de carrocería, pintura automotriz de nivel profesional, reparaciones en fibra de vidrio y plástico. Realizo montaje de parabrisas y cristales automotrices, además de cambio de empaquetaduras de puertas y reparación de chapas y cremalleras vehiculares. Mi compromiso es garantizar acabados de primera calidad que superan los estándares más exigentes de la industria.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Técnico Especializado en Sistemas Eléctricos y Electrónicos</h3>
+                <span class="timeline-date">2010</span>
+                <p class="timeline-text">
+                  Desarrollé una especialización avanzada en diagnóstico y reparación de sistemas eléctricos y electrónicos vehiculares modernos. Utilizo equipos de diagnóstico de última generación para identificar y resolver fallos en sistemas complejos como inyección electrónica, ABS, airbags, sistemas de climatización y computadoras de abordo.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Mecánico Automotriz Profesional Independiente</h3>
+                <span class="timeline-date">2022 </span>
+                <p class="timeline-text">
+                  Como especialista independiente, ofrezco servicios integrales de mecánica automotriz de alta calidad. Incluyo soldadura profesional en aluminio, acero y estructuras metálicas, restauración vehicular completa, y una amplia gama de servicios de mantenimiento y reparación. Mi enfoque siempre prioriza la seguridad del cliente, la durabilidad de los trabajos y la máxima satisfacción.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="skills">
+            <h3 class="h3 skills-title">Especialidades y Servicios</h3>
+            <ul class="skills-list">
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="hammer-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Latonería Profesional</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="color-palette-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Pintura Automotriz de Calidad</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="construct-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Reparación en Fibra de Vidrio</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="flash-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Soldadura Estructural</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="settings-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Mecánica General Automotriz</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="window-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Montaje de Parabrisas y Cristales</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="shield-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Reparación de Chapas y Cremalleras</h4>
+                </div>
+              </li>
+              <li class="skills-item">
+                <div class="skills-icon">
+                  <ion-icon name="checkmark-circle-outline"></ion-icon>
+                </div>
+                <div class="skills-content">
+                  <h4>Cambio de Empaquetaduras de Puertas</h4>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!-- ===== CONTACTO ===== -->
+        <article class="contacto" data-page="contacto">
+          <header>
+            <h2 class="h2 article-title">Contacto</h2>
+          </header>
+
+        
+
+          <section class="contact-info">
+            <h3 class="h3 contact-title">Información de Contacto</h3>
+
+            <div class="contact-content">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <ion-icon name="location-outline"></ion-icon>
+                </div>
+                <div class="contact-details">
+                  <h4>Ubicación</h4>
+                  <p>La Virginia, Risaralda, Colombia</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <ion-icon name="call-outline"></ion-icon>
+                </div>
+                <div class="contact-details">
+                  <h4>Teléfono</h4>
+                  <a href="tel:+573168972965">+57 316 897 2965</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <ion-icon name="mail-outline"></ion-icon>
+                </div>
+                <div class="contact-details">
+                  <h4>Email</h4>
+                  <a href="mailto:molinacastanoc@gmail.com">molinacastanoc@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <ion-icon name="time-outline"></ion-icon>
+                </div>
+                <div class="contact-details">
+                
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!-- Ionicons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+
+    <!-- JS -->
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
